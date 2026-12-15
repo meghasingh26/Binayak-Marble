@@ -134,7 +134,8 @@ const galleryItems = [
   },
   {
     name: "Designer Spaces",
-    image: "https://images.unsplash.com/photo-1600607687644-ce8a6c25118c?w=900"
+    image:"https://images.unsplash.com/photo-1600607687644-c7171b42498f?w=900"
+    // image: "https://images.unsplash.com/photo-1600607687644-ce8a6c25118c?w=900"
   }
 ];
 
